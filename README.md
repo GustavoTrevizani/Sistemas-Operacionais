@@ -1,4 +1,4 @@
-# Trabalho 1 - Sistemas Operacionais
+# Simulador de Escalonamento de Processos - Round Robin com Feedback - Sistemas Operacionais
 
 ## 1. Objetivo
 Este projeto tem como objetivo implementar um **simulador de escalonamento de processos** utilizando o algoritmo **Round Robin com Feedback**.  
